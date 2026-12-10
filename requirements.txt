@@ -1,0 +1,6 @@
+torch>=2.0
+numpy
+scipy
+pandas
+statsmodels
+denseweight==0.1.2

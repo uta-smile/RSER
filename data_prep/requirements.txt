@@ -1,0 +1,7 @@
+# embed_esm.py
+transformers
+# embed_shorkie.py (TensorFlow); install from https://github.com/calico/baskerville-yeast
+# baskerville
+# embed_yorzoi.py; install from https://github.com/tom-ellis-lab/yorzoi
+# yorzoi
+h5py
