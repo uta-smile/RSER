@@ -2,6 +2,8 @@
 
 This repository contains the PyTorch implementation of **"Diagnosing and Mitigating Uneven Response-Space Recovery in Yeast Gene-Deletion Phenotype Prediction"** (AAAI 2027).
 
+📄 **Paper (extended version with appendices):** [paper/RSER_AAAI27_extended.pdf](paper/RSER_AAAI27_extended.pdf)
+
 ## 📖 Overview
 
 Condition-specific phenotypes of yeast gene deletions are usually predicted with regression models that are trained and evaluated with sample-averaged objectives and metrics. Averaging emphasizes densely populated response regions and hides systematic failures in sparsely observed parts of the response range. Across ten yeast growth-phenotype datasets, several gene representations and several backbones, good aggregate accuracy coexists with poor recovery in few-shot response regions.
@@ -17,6 +19,8 @@ Evaluation follows the shot-region protocol of imbalanced regression (many-, med
 
 ```text
 RSER/
+├── paper/
+│   └── RSER_AAAI27_extended.pdf   # Main paper with the supplementary appendices
 ├── data_prep/
 │   ├── build_datasets.py   # Ten growth-phenotype datasets from the Yeast Phenome compendium
 │   ├── embed_esm.py        # ESM2-650M protein representations
